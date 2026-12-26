@@ -1,72 +1,123 @@
-# Base Message DApp (Mainnet Ready)
+## Project Vision
 
-A simple on-chain message board built for the **Base** blockchain using **Hardhat + Ethers.js + HTML frontend**.
-Supports both **Base Sepolia (testnet)** and **Base mainnet**.
+Base Message DApp is designed to make decentralized
+communication more accessible to developers, students,
+and Web3 enthusiasts.
 
-## 1. Install dependencies
+The project provides a practical foundation for exploring
+on-chain messaging, smart contract interactions, wallet
+connectivity, and decentralized application development
+within the Base and Ethereum ecosystems.
 
-```bash
+## Project Objectives
+
+- Simplify decentralized messaging development.
+- Provide a practical learning resource for Web3 developers.
+- Improve accessibility to blockchain-based applications.
+- Develop reusable smart contract components.
+- Encourage community-driven development and collaboration.
+
+## Local Development
+
+### Prerequisites
+
+- Node.js and npm
+- Git
+- MetaMask or a compatible Web3 wallet
+- Basic knowledge of Solidity and JavaScript
+
+### Getting Started
+
+Clone the repository:
+
+git clone https://github.com/Mkatech/base-message-dapp-mainnet.git
+
+Navigate to the project directory:
+
+cd base-message-dapp-mainnet
+
+Install project dependencies:
+
 npm install
+
+Compile the smart contracts:
+
 npx hardhat compile
-```
 
-## 2. Configure environment (.env)
+Run the available smart contract tests:
 
-Create a `.env` file in the project root (you can copy from `.env.example`):
+npx hardhat test
 
-```env
-PRIVATE_KEY=0xyourprivatekeyhere
-BASE_SEPOLIA_RPC=https://sepolia.base.org
-BASE_MAINNET_RPC=https://mainnet.base.org
-BASESCAN_API_KEY=your_basescan_api_key_here
-```
+Review the existing network configuration before deploying
+to Base Mainnet or Base Sepolia.
 
-- `PRIVATE_KEY` = deployer wallet (must have ETH on Base mainnet to deploy there)
-- Never commit `.env` to GitHub.
+Never commit private keys, wallet credentials, or sensitive
+environment variables to the repository.
 
-## 3. Deploy to Base Sepolia (optional test)
+## Development Roadmap
 
-```bash
-npm run deploy:baseSepolia
-```
+### Phase 1: Core Improvements
 
-## 4. Deploy to Base Mainnet
+- Improve project documentation.
+- Enhance smart contract architecture.
+- Expand automated test coverage.
+- Improve error handling and transaction reliability.
 
-```bash
-npm run deploy:base
-```
+### Phase 2: Security and Performance
 
-Copy the address printed like:
+- Conduct smart contract security reviews.
+- Optimize gas consumption.
+- Improve input validation.
+- Introduce automated security checks.
 
-```text
-MessageBoard deployed to: 0xYourMainnetContractAddress
-```
+### Phase 3: User Experience
 
-Then open `frontend/app.js` and set:
+- Modernize the frontend interface.
+- Improve mobile responsiveness.
+- Enhance wallet connectivity.
+- Add transaction status notifications.
+- Improve accessibility.
 
-```js
-const CONTRACT_ADDRESS = "0xYourMainnetContractAddress";
-```
+### Phase 4: Community and Ecosystem
 
-## 5. Use the frontend
+- Introduce reusable Web3 components.
+- Publish developer tutorials.
+- Establish automated CI/CD workflows.
+- Encourage open-source contributions.
+- Explore advanced decentralized messaging features.
 
-1. Open `frontend/index.html` in your browser (or host it somewhere).
-2. In MetaMask, use the **Base** network:
-   - RPC: `https://mainnet.base.org`
-   - Chain ID: `8453`
-   - Explorer: `https://basescan.org`
-3. Connect wallet and send a message.
+## Contributing
 
-## 6. Commit & Push to GitHub
+Community contributions are welcome.
 
-```bash
-git init
-git add .
-git commit -m "Initial commit - Base Message DApp (mainnet ready)"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
+Developers can contribute through:
 
-Replace `<your-username>` and `<your-repo>` with your actual GitHub username and repository name.
-# Guild verification update
+- Bug reports and fixes.
+- Feature suggestions.
+- Smart contract improvements.
+- Documentation updates.
+- Security recommendations.
+- User interface enhancements.
+
+To contribute, fork the repository, create a feature
+branch, make your changes, and submit a pull request
+with a clear description of your improvements.
+
+## Security
+
+Blockchain transactions may be irreversible, and public
+on-chain messages should not be considered private.
+
+Users should never submit confidential information,
+private keys, passwords, or personal data through
+the application.
+
+The project is under active development and should not
+be considered independently security-audited.
+
+## Long-Term Vision
+
+The long-term goal is to establish Base Message DApp
+as an accessible, reliable, and reusable resource for
+developers building decentralized communication
+applications within the Web3 ecosystem.
